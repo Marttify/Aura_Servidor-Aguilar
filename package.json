@@ -1,0 +1,18 @@
+{
+  "name": "entrega1-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Proyecto realizado para el curso de backend 1 sobre ecommerce",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/app.js",
+    "dev": "node --watch src/app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
